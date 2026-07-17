@@ -12,8 +12,8 @@ export const site = {
   intro:
     "I build full-stack and mobile products end to end — from embedded sensors and IoT pipelines to polished React front-ends. I care about fast, accessible interfaces and clean, maintainable systems.",
   // Canonical URL of the deployed site (used for SEO + Open Graph). No trailing slash.
-  // ↓ After the first Vercel deploy, replace this with your real URL and push again.
-  url: "https://samarthya-portfolio.vercel.app",
+  // Canonical deployed URL (no trailing slash).
+  url: "https://portfolio-red-eight-ga453xodim.vercel.app",
   // Used for the OG/Twitter card description and meta description.
   description:
     "Samarthya Dev Gupta — Electronics & Computer Engineering undergrad at Thapar and software developer building full-stack web, mobile, and IoT products.",
