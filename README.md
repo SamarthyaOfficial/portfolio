@@ -21,7 +21,7 @@ Almost all editable content lives in **`src/data/content.ts`**. Search the repo 
 
 **Also replace:**
 
-- **`public/resume.pdf`** — drop in your real resume PDF (keep the filename, or update `links.resume` in `content.ts`).
+- **`public/Samarthya_Dev_Gupta_Resume.pdf`** — your resume PDF (keep the filename, or update `links.resume` in `content.ts`).
 
 > Tip: if a project doesn't have a live demo or repo yet, delete that `demo:` or `github:` line in `content.ts` and the button simply won't render.
 

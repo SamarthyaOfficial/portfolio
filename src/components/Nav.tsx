@@ -55,7 +55,7 @@ export default function Nav() {
         </a>
 
         {/* Desktop links */}
-        <ul className="hidden items-center gap-1 sm:flex">
+        <ul className="hidden items-center gap-1 md:flex">
           {navItems.map((item) => (
             <li key={item.id}>
               <a
@@ -78,7 +78,7 @@ export default function Nav() {
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label="Toggle navigation menu"
-          className="rounded-md p-2 text-muted transition-colors hover:text-accent sm:hidden"
+          className="rounded-md p-2 text-muted transition-colors hover:text-accent md:hidden"
         >
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
             {open ? (
@@ -94,7 +94,7 @@ export default function Nav() {
       {open && (
         <ul
           id="mobile-menu"
-          className="border-t border-border bg-bg px-6 py-2 sm:hidden"
+          className="border-t border-border bg-bg px-6 py-2 md:hidden"
         >
           {navItems.map((item) => (
             <li key={item.id}>
