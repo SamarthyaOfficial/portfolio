@@ -50,15 +50,6 @@ export const experience: Experience[] = [
       "Completed PortSwigger labs using tools such as Burp Suite.",
     ],
   },
-  {
-    role: "Technical Analyst",
-    org: "Team FATEH & Team OORJA",
-    period: "Dec 2023 – Dec 2024",
-    points: [
-      "Designed an RTD safety circuit for a Formula Student EV in KiCad.",
-      "Analysed sensor and telemetry data across two engineering platforms.",
-    ],
-  },
 ];
 
 export type Project = {
@@ -166,8 +157,8 @@ export const achievements: string[] = [
 // Smooth-scroll anchor targets used by the nav. `id` must match each <section id>.
 export const navItems = [
   { id: "about", label: "About" },
-  { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
+  { id: "experience", label: "Experience" },
   { id: "skills", label: "Skills" },
   { id: "education", label: "Education" },
   { id: "contact", label: "Contact" },
